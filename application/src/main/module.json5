@@ -32,20 +32,6 @@
         ]
       }
     ],
-    "extensionAbilities": [
-      {
-        "name": "EntryBackupAbility",
-        "srcEntry": "./ets/hiwearmainability/HiWearMainAbility.ets/",
-        "type": "backup",
-        "exported": false,
-        "metadata": [
-          {
-            "name": "ohos.extension.backup",
-            "resource": "$profile:main_pages"
-          }
-        ],
-      }
-    ],
     "metadata": [
       {
         "name": "wearEngineRemoteAppNameList",

@@ -24,7 +24,7 @@ It enables an Android phone to communicate with a Huawei Smart Next Wearable dev
 
 ## Stack
 
-- **Languages**: ArkTS (Huawei SportWatch, Lite Wearable)
+- **Languages**: ArkTS, ArkUI (HarmonyOS smart watch)
 - **Tools**: DevEco Studio 5.1.0.849
 - **Libraries**: Wear Engine SDK
    - Huawei P2P Messaging
@@ -94,9 +94,9 @@ HMOS Next Wearable
 ## Requirements
 
 1. **Huawei DevEco IDE**: Required for developing the Huawei watch app.
-2. Configure signing settings index.ets and please do not forget change module.json `YOUR_PHONE_APP_BUNDLE_NAME`:
-   - `YOUR_PHONE_APP_BUNDLE_NAME`
-   - `YOUR_PHONE_APP_FINGERPRINT`
+2. Configure signing in DevEco Studio, then replace the placeholders with your Android phone app's values:
+   - `YOUR_MOBILE_PACKAGE_NAME` in `application/src/main/ets/services/WearEngineService.ets` and in `application/src/main/module.json5` (`wearEngineRemoteAppNameList`)
+   - `YOUR_MOBILE_FINGERPRINT` in `application/src/main/ets/services/WearEngineService.ets`
 
 ## Supported Devices
 
